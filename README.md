@@ -1,4 +1,4 @@
-# E-commerce-sales-data11
+# E-commerce-sales-data1
 🛒 E-Commerce Sales Data Analysis:
 A Data Analytics Project using Python, Excel & Visualization Tools
 
@@ -89,7 +89,7 @@ E-Commerce-Sales-Analysis/
 
 ▶️ How to Run This Project
 1. Clone the repository
-git clone https://github.com/your-username/E-Commerce-Sales-Analysis.git
+git clone https://https://github.com/chenchu1234/E-commerce-sales-data1.git
 2. Install required libraries
 pip install -r requirements.txt
 3. Launch Jupyter Notebook
